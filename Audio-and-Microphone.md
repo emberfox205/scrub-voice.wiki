@@ -1,5 +1,3 @@
-# ReSpeaker 6-Mic Circular Array Guide
-
 Quick reference for hardware audio recording, mixer calibration, and playback testing on the Raspberry Pi 4.
 
 ---
